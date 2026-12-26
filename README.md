@@ -19,7 +19,7 @@ Credit card fraud costs banks and consumers billions of dollars every year, and 
 | File | Description |
 |---|---|
 | `Credit_Card_Fraud_Detection.ipynb` | The main Jupyter notebook — full analysis, modeling, and evaluation |
-| `Credit_Card_Fraud_Detection_Research_Paper_(Anshika_Gupta).pdf` | An accompanying academic write-up of this project, covering related work, methodology, and results in paper format |
+| `Credit_Card_Fraud_Detection_Research_Paper_(Devang_Solanki).pdf` | An accompanying academic write-up of this project, covering related work, methodology, and results in paper format |
 | `images/` | Charts referenced in this README |
 | `README.md` | This file |
 
@@ -100,7 +100,7 @@ Of these, **recall** matters most here: a missed fraud case (false negative) is 
 
 ## 📄 Research Paper
 
-This repo includes `Credit_Card_Fraud_Detection_Research_Paper_(Anshika_Gupta).pdf`, an unpublished academic write-up of this project completed as coursework at The NorthCap University. It covers related work from other published fraud-detection studies, a fuller methodology section (including Borderline-SMOTE for class balancing), and a formal results comparison across all five models — worth a read if you want more context beyond the notebook itself.
+This repo includes `Credit_Card_Fraud_Detection_Research_Paper_(Devang_Solanki).pdf`, an unpublished academic write-up of this project completed as coursework at The NorthCap University. It covers related work from other published fraud-detection studies, a fuller methodology section (including Borderline-SMOTE for class balancing), and a formal results comparison across all five models — worth a read if you want more context beyond the notebook itself.
 
 ## 🛠️ Tech Stack
 
